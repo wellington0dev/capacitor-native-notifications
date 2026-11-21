@@ -1,0 +1,47 @@
+{
+  "name": "capacitor-native-notifications",
+  "version": "0.1.0",
+  "description": "Reusable Capacitor 8 plugin for native notifications, scheduling, event buffering and history on Android, with a safe web implementation.",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/",
+    "android/src/main/",
+    "android/build.gradle",
+    "docs/",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "clean": "node --input-type=module -e \"import { rmSync } from 'node:fs'; rmSync('dist', { recursive: true, force: true })\""
+  },
+  "keywords": [
+    "capacitor",
+    "capacitor-plugin",
+    "notifications",
+    "android",
+    "scheduling"
+  ],
+  "capacitor": {
+    "android": {
+      "src": "android"
+    }
+  },
+  "peerDependencies": {
+    "@capacitor/core": ">=8.0.0 <9"
+  },
+  "devDependencies": {
+    "@capacitor/core": "8.6.2",
+    "typescript": "~5.9"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
