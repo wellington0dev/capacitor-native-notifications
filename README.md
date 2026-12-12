@@ -3,10 +3,11 @@
 Reusable Capacitor 8 plugin for native notifications on Android, with a safe web implementation.
 It has **no dependency on, or import from, any Helena project** — it is a standalone local repository.
 
-> **Status: 0.1.0 (private, unlicensed).** The source repository is
+> **Status: 0.1.0 (private, MIT prepared locally).** The source repository is
 > `https://github.com/wellington0dev/capacitor-native-notifications.git` and is
-> currently private. No npm package has been published. Choose a definitive
-> license and update `package.json` / this README before any public distribution.
+> currently private. An MIT LICENSE and package metadata have been prepared in
+> the local working tree, pending rights confirmation, commit/publication, and a
+> repository-visibility decision. No npm package has been published.
 
 ## What it provides
 
